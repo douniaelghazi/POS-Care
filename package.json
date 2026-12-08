@@ -1,0 +1,11 @@
+{
+  "name": "poscare-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently --kill-others-on-fail --names BACKEND,FRONTEND --prefix-colors blue,magenta --prefix \"[{name}] \" \"npm --prefix poscare-backend start\" \"npm --prefix poscare-frontend run web\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

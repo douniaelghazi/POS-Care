@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.expo/
+dist/
+web-build/
+coverage/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
