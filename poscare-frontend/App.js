@@ -8,7 +8,7 @@ import { CameraView, useCameraPermissions } from "expo-camera";
 import * as ImagePicker from "expo-image-picker";
 import * as DocumentPicker from "expo-document-picker";
 
-const API_BASE = "https://poscareatlas.onrender.com/api";
+const API_BASE = "http://localhost:5000/api";
 
 const COLORS = {
   bg: "#F4F6F9", white: "#FFFFFF", ink: "#0F172A", muted: "#64748B",
